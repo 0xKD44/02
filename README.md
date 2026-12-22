@@ -1,6 +1,6 @@
 # Animal Crossing Social Portal
 
-This is an independently made project. Its purpose was to help me better understand the security vulnerabilities when using PHP and SQL. As well as critically think ways to make the environment more secure.
+An independent project exploring PHP and SQL security vulnerabilities and mitigation techniques through a mock social media website.
 
 ## **Resources Referenced:**
 - [W3Schools](https://www.w3schools.com/)
