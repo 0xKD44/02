@@ -1,6 +1,6 @@
 # Animal Crossing Social Portal
 
-Independently developed a mock social media website using PHP and SQL to investigate database security practices. The project focused on understanding vulnerabilities associated with password storage, database credentials, and user authentication while exploring potential security improvements.
+Independently developed a mock social media website using PHP and SQL to investigate database security practices. The project focused on database security and user input vulnerabilities.
 
 ## **Resources Referenced:**
 - [W3Schools](https://www.w3schools.com/)
